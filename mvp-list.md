@@ -18,5 +18,5 @@ Mini Pokedex – An interactive Pokedex visually modeled after the original 1997
 `0.25 days`
 * Add polished styling to the homepage and components that display a single Pokemon's information with HTML & CSS
 
-## 2. Production README
+## 5. Production README
 `0.25 days`
