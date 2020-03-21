@@ -14,5 +14,9 @@ Mini Pokedex – An interactive Pokedex visually modeled after the original 1997
 * Create a basic skeleton for the homepage and each Pokemon's individual display page with HTML & CSS
 * Display fetched information from the backend in the frontend for all and a single Pokemon in basic text form
 
+## 4. Frontend Styling
+`0.25 days`
+* Add polished styling to the homepage and components that display a single Pokemon's information with HTML & CSS
+
 ## 2. Production README
-`0.5 days`
+`0.25 days`
